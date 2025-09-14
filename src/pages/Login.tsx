@@ -97,7 +97,7 @@ export default function Login() {
 
       transition="all 0.3s ease"
       _hover={{
-        boxShadow: '0 0 12px rgba(59, 130, 246, 0.6)', // glowing effect
+        boxShadow: '0 0 12px rgba(59, 130, 246, 0.6)', transform: 'translateY(-1px)', // glowing effect 
         borderColor: '#ffa500' }}>
         
         <Card
@@ -120,6 +120,7 @@ export default function Login() {
                     alt="GDG Logo"
                     boxSize="80px"
                     display="inline-block"
+                    
                     padding="1px"   border-radius="20%"
   background="linear-gradient(135deg, #4285f4, #ea4335, #fbbc04, #34a853)"
   background-size=" 30% 30%"
@@ -128,8 +129,7 @@ export default function Login() {
 
 
 
-                    objectFit="contain"  borderRadius="12px" _hover={{boxShadow: '0 0 12px rgba(59, 130, 246, 0.6)', // glowing effect transform: 'scale(1.05)', // optional: slight zoom for drama
-        zIndex: 10, }}
+                    objectFit="contain"  borderRadius="12px" _hover={{boxShadow: '0 0 12px rgba(59, 130, 246, 0.6)',transform: 'translateY(-1px)', zIndex: 10, }}
 
 
                       />
@@ -140,17 +140,17 @@ export default function Login() {
                       color="neutral.900"
                       fontFamily="Google Sans"
                       textAlign="center"
-                      mt="-6"
+                      mt="-2"
                       
                     >
                       Sign In
                     </Text>
                     <Text
-                      fontSize="16px"
+                      fontSize="18px"
                       color="neutral.700"
                       fontFamily="Google Sans Text"
                       textAlign="center"
-                      mt="-12"
+                      mt="-16"
 
 
                       
@@ -277,6 +277,8 @@ export default function Login() {
                       fontFamily="Google Sans"
                       ml='-110'
                       cursor="pointer"
+                      mb={1}
+                      
 
                       _hover={{ textDecoration: 'none', color: 'primary.600' }}
                     >
@@ -305,7 +307,5 @@ export default function Login() {
         </Card>
       </Container>
     </Box>
-  );
-} 
   );
 } 
